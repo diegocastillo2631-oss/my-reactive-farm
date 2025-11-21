@@ -8,9 +8,8 @@ import { useEffect, useState } from "react";
  * - Sin dependencias externas. Usar en cualquier parte de la app.
  */
 export default function DarkModeToggle({ className = "" }) {
-  const [isDark, setIsDark] = useState(() =>
-    document.documentElement.classList.contains("dark")
-  );
+  const [isDark, setIsDark] = useState(true);
+
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", isDark);
